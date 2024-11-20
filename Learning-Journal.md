@@ -8,9 +8,7 @@ Ik lees een artikel over New Responsive - media queries etc.
 
 https://web.dev/articles/new-responsive
 
-![image](https://github.com/user-attachments/assets/1e4c5765-eac3-4e7d-9fcb-d7c6f153fbde)
-
-## Responsive to user 
+## User-reference queries: responsive to user 
 
 Als je met de zorg voor de user een applicatie gaat bouwen, moet je gebruik van user preference media queries (vanaf level 4). 
 
@@ -23,6 +21,7 @@ Als je met de zorg voor de user een applicatie gaat bouwen, moet je gebruik van 
 * **prefers-color-scheme**
 
 * **inverted-colors**
+
 
 ## Container queries
 
